@@ -1,0 +1,9 @@
+{
+  "show": true,
+  "title": "Elite",
+  "message": "Join our Telegram for updates & mods",
+  "telegram": "https://t.me/elitevishal",
+  "btn1": "Telegram",
+  "btn2": "Close",
+  "closable": true
+}
