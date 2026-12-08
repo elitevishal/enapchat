@@ -1,0 +1,9 @@
+{
+  "version": 0,
+  "force": false,
+  "cancelable": true,
+  "title": "New Update Available",
+  "message": "Elite Protect v5 is here!\n\n• Bug fixes\n• New features",
+  "button": "Update Now",
+  "url": "https://elitewhatsapp.pages.dev/"
+}
